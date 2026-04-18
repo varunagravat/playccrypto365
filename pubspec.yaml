@@ -1,0 +1,41 @@
+name: playcrypto365
+description: "Playcrypto 365 - Premium Crypto Gaming App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management (MVVM)
+  provider: ^6.1.2
+
+  # HTTP Client
+  dio: ^5.7.0
+
+  # Google Fonts
+  google_fonts: ^6.2.1
+
+  # Image Caching
+  cached_network_image: ^3.4.1
+
+  # Shimmer loading effect
+  shimmer: ^3.0.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
